@@ -4,7 +4,3 @@ default_platform = "web"
 
 [web.app]
 title = "Pocket Ledger"
-
-[web.resource]
-style = []
-script = []
