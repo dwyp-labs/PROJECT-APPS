@@ -1,0 +1,13 @@
+[package]
+name = "pocket-ledger"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+dioxus = { version = "0.6.3", default-features = false, features = ["asset", "document", "hooks", "html", "launch", "macro", "signals"] }
+
+[features]
+default = ["web"]
+web = ["dioxus/web"]
+desktop = ["dioxus/desktop"]
+mobile = ["dioxus/mobile"]
